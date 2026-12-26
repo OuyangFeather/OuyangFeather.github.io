@@ -1,0 +1,14 @@
+{
+  "name": "LiraLink",
+  "short_name": "LiraLink",
+  "description": "把电脑的算力，握在手心。Windows 主机、Android 客户端与 Moonlight 电脑控制端。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eaf5ff",
+  "theme_color": "#eaf5ff",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
